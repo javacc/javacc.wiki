@@ -8,6 +8,7 @@ Also visit the JavaCC web site: http://javacc.org/
 
 
 Publishing to Maven Central: How-to
+
 For publishing JavaCC to Maven Central, you need to follow the procedure described here](http://central.sonatype.org/pages/producers.html), but without creating a group since it is already in, with those indications:
 
 Project's name: net.java.dev.javacc
