@@ -4,8 +4,9 @@ The JavaCC 7.0.0 introduces a table driven generation for the lexer part for Jav
 
 Contact Sreeni for more details on this new feature.
 
-Also visit the JavaCC web site: http://javacc.org/
+Also visit the [JavaCC web site](http://javacc.org/) 
 
+and the excellent Theodore S. Norvell's [JavaCC FAQ](http://www.engr.mun.ca/~theo/JavaCC-FAQ/)
 
 # Publishing to Maven Central: How-to #
 
